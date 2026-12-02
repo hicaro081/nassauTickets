@@ -77,3 +77,4 @@ Acesse o endereço apresentado pelo Vite, normalmente:
 ## Observação
 
 Projeto acadêmico desenvolvido para demonstrar um sistema de controle de atendimento em laboratório de análises clínicas.
+Colaborador: Luis Felipe
